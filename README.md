@@ -4,6 +4,9 @@
 
 ---
 
+* https://journals.aps.org/prl/abstract/10.1103/fm8m-kz13
+
+---
 
 
 * https://github.com/ericrenone/Sherman-Morrison-Meets-Sherrington-Kirkpatrick-A-Mathematical-Bridge-in-Spin-Glass-Theory
